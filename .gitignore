@@ -1,0 +1,11 @@
+# Binaries
+bin/
+
+# Agent-specific files
+.gemini/
+
+# VS Code files
+.vscode/
+
+# Generated reports
+repayment_schedule.csv
